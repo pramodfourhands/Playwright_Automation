@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Environment variables (NEVER commit secrets!)
+.env
+
+# Cache and auth (contains sensitive data)
+cache/
+*.json
+
+# Logs and screenshots
+logs/
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Playwright
+playwright-report/
+test-results/
+playwright/.auth/
+
+# Keep structure but ignore content
+!cache/.gitkeep
+!logs/.gitkeep
